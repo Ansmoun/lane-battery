@@ -1,8 +1,13 @@
 # lane-battery
 
-Aplicación de batería para [LaneTK](https://github.com/Ansmoun/lanetk). Muestra el estado, la capacidad, la salud y la historia de carga de la batería del sistema.
+Aplicación de batería para [LaneTK](https://github.com/Ansmoun/LaneTK).
+Muestra el estado, la capacidad, la salud y la historia de carga de la
+batería del sistema.
 
-Forma parte del ecosistema del entorno [Lane](https://github.com/Ansmoun/lane) pero es autónoma: puede instalarse y usarse sin el entorno completo, siempre que LaneTK esté presente.
+Forma parte del ecosistema del entorno
+[Lane](https://github.com/Ansmoun/Lane) pero es autónoma: puede
+instalarse y usarse sin el entorno completo, siempre que LaneTK esté
+presente.
 
 ## Requisitos
 
@@ -10,6 +15,9 @@ Forma parte del ecosistema del entorno [Lane](https://github.com/Ansmoun/lane) p
 - LaneTK instalado en `/opt/lanetk` o clonado en `~/proyectos/lanetk`
 - Un servidor X en ejecución
 - Acceso a `/sys/class/power_supply/BAT*`
+
+En escritorio sin batería, la app muestra un aviso ("Sin batería
+detectada") en lugar de telemetría.
 
 ## Instalación
 
